@@ -1,0 +1,54 @@
+{
+  "entryPagePath": "pages/home/home",
+  "pages": [
+    "pages/_debugBus/index",
+
+    "pages/home/home",
+    "pages/index/index",
+    "pages/publish/publish",
+    "pages/bounty/bounty",
+    "pages/missing/missing",
+    "pages/user/user",
+
+    "pages/myAccepted/myAccepted",
+    "pages/wallet/wallet",
+    "pages/settings/settings",
+    "pages/settings/realname/realname",
+    "pages/settings/enterprise/enterprise",
+    "pages/achievements/achievements",
+    "pages/chatList/chatList",
+    "pages/notice/notice",
+    "pages/myTasks/myTasks",
+
+    "pages/taskDetail/taskDetail",
+    "pages/admin/admin",
+    "pages/chat/chat",
+    "pages/taskDoc/taskDoc"
+  ],
+  "window": {
+    "navigationBarTitleText": "佣兵大厅",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "list": [
+      { "pagePath": "pages/home/home", "text": "首页" },
+      { "pagePath": "pages/index/index", "text": "任务" },
+      { "pagePath": "pages/bounty/bounty", "text": "悬赏" },
+      { "pagePath": "pages/missing/missing", "text": "归巢" },
+      { "pagePath": "pages/user/user", "text": "我的" }
+    ],
+    "color": "#888888",
+    "selectedColor": "#007aff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "custom": false
+  },
+  "permission": {},
+  "requiredPrivateInfos": [
+    "chooseLocation"
+  ],
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

@@ -1,0 +1,64 @@
+/* app.wxss
+ * 用于定义全局样式。在微信小程序中，由于不支持 CSS 预处理或
+ * Tailwind 等框架，我们手动定义一些常用的样式类，便于复用。
+ */
+
+/* 页面容器 */
+.container {
+  padding: 32rpx;
+  background-color: #f9fafb;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* 卡片 */
+.card {
+  background-color: #ffffff;
+  border-radius: 20rpx;
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+  border: 1rpx solid #e5e7eb;
+}
+
+/* 标题 */
+.title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 16rpx;
+}
+
+/* 描述文本 */
+.desc {
+  font-size: 28rpx;
+  color: #6b7280;
+  margin-bottom: 16rpx;
+  line-height: 1.4;
+}
+
+/* 元信息，例如奖励、位置等 */
+.meta {
+  font-size: 24rpx;
+  color: #9ca3af;
+}
+
+/* 按钮样式 */
+.btn {
+  display: inline-block;
+  padding: 16rpx 32rpx;
+  border-radius: 12rpx;
+  text-align: center;
+  font-size: 28rpx;
+  line-height: 1;
+}
+
+.btn-primary {
+  background-color: #3b82f6;
+  color: #ffffff;
+}
+
+.btn-danger {
+  background-color: #ef4444;
+  color: #ffffff;
+}
